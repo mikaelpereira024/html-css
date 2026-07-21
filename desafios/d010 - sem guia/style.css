@@ -1,0 +1,156 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: "android";
+    src: url('pacote-projeto-d010/fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #84E1AD;
+    margin: 0px;
+}
+
+header {
+    background-image: linear-gradient(to top, #14522F, #249454, #3ACF7B );
+    padding: 10px 10px 1px 10px;
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.356);
+}
+
+header > h1 {
+    text-align: center;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.445);
+}
+
+header > p {
+    color: white;
+    text-align: center;
+    padding: 15px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.445);
+}
+
+nav > a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    margin-right: 15px;
+    font-size: 14px;
+    padding: 10px;
+}
+
+nav > a:hover {
+    background-color: #3ACF7B;
+    color: #14522F;
+    border-radius: 5px;
+}
+
+main {
+    background-color: white;
+    width: auto;
+    margin: 0px 120px 10px 120px;
+    border-radius: 0px 0px 10px 10px;
+    box-shadow: 0px 2px 3px 1px rgba(0, 0, 0, 0.274);
+}
+
+article {
+    padding: 15px;
+}
+
+h1 {
+    font-family: 'android';
+    font-weight: normal;
+    color: #14522F;
+    text-align: left
+}
+
+h2 {
+    font-family: 'android';
+    font-weight: normal;
+    color: #14522F;
+    background-image: linear-gradient(to right, #2dbb6b50, white);
+    text-indent: 5px;
+}
+
+p {
+    text-indent: 30px;
+    text-align: justify;
+}
+
+p > a {
+    text-decoration: none;
+    color: #14522F;
+    font-weight: bold;
+}
+
+p > a:hover {
+    text-decoration: underline;
+    background-color: #2494543d;
+}
+
+p > a::after {
+    content: '🔗';
+}
+
+span {
+    color: #14522F;
+    font-weight: bold;
+}
+
+img {
+    display: block;
+    margin: auto;
+}
+
+#video {
+    background-color: #14522F;
+    margin: auto;
+    padding: 20px 0px 20px 0px;
+}
+
+#video > iframe {
+    display: block;
+    margin: auto;
+}
+
+.extra {
+    background-color: #84e1ac7a;
+    padding: 1px 10px 10px 10px;
+    border-radius: 0px 0px 10px 10px;
+}
+
+ul {
+    text-indent: -40px;
+}
+
+.paragrafoextra {
+    color: white;
+    background-color: #2ebd6c;
+    margin-bottom: 0px;
+    padding: 10px 10px 10px 0px;
+    text-indent: 7px;
+    font-weight: 600;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.articleextra {
+    padding: 0px;
+    margin: 0px 15px 0px 15px;
+    border-radius: 10px;
+    box-shadow: 2px 3px 2px 0px rgba(0, 0, 0, 0.205);
+}
+
+footer > p {
+    background-color: #14522F;
+    color: white;
+    text-align: center;
+    padding: 10px 0px 10px 0px;
+    margin-bottom: 0px;
+}
+
+footer > p > span {
+    color: white;
+    font-style: italic;
+}
